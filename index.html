@@ -22,6 +22,7 @@
     <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
     <nav id="primary-nav" class="nav">
       <a href="#how">How it works</a>
+      <a href="#schedule">Schedule</a>
       <a href="#sessions">Conversations</a>
       <a href="#boundaries">What this is</a>
       <a class="nav-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
@@ -35,7 +36,7 @@
         <h1>Sometimes you don't need an answer.<br><em>You just need someone to listen.</em></h1>
         <p class="hero-lede">A calm, private space to say what's on your mind — without judgment, pressure, or the expectation that you have it all figured out.</p>
         <div class="hero-actions">
-          <a class="button button-dark" href="#sessions">Explore conversations <span aria-hidden="true">→</span></a>
+          <a class="button button-dark" href="#schedule">Find a time to talk <span aria-hidden="true">→</span></a>
           <a class="text-link" href="#how">See how it works</a>
         </div>
         <div class="hero-note"><span class="note-icon" aria-hidden="true">♡</span><span>Come as you are. Start wherever you are.</span></div>
@@ -89,9 +90,28 @@
       <details><summary>How much does a conversation cost?<span>+</span></summary><p>Session pricing has not yet been published. Any fee and session details will be shared and agreed upon before a booking is confirmed.</p></details>
     </div></div></section>
 
-    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><div class="contact-mark" aria-hidden="true">♡</div><p class="eyebrow">Whenever you're ready</p><h2>There's room<br>for <em>your story.</em></h2><p>Whether you know exactly what you want to talk about or have no idea where to start, the first step can be a simple hello.</p><a class="button button-light" href="mailto:hello@heretolisten.example?subject=Here%20to%20Listen%20inquiry">Start a conversation <span aria-hidden="true">↗</span></a><small>Contact email is a setup placeholder and must be replaced before launch.</small></div></section>
+    <section class="schedule-section" id="schedule">
+      <div class="section-wrap">
+        <div class="section-kicker">06 / Choose a time</div>
+        <div class="schedule-heading"><div><h2>Let's find a time<br><em>to talk.</em></h2><p class="body-large">Choose an available time that works for you. You'll be able to review the appointment details before confirming through Calendly.</p></div><div class="schedule-note"><span>♡</span><p>There's no need to explain everything in advance. A simple booking is enough to get started.</p></div></div>
+        <div class="calendly-shell"><div class="calendly-inline-widget" data-url="https://calendly.com/jonmarlow" style="min-width:320px;height:760px;"></div><noscript><p class="calendly-fallback">JavaScript is required for the embedded calendar. <a href="https://calendly.com/jonmarlow" target="_blank" rel="noopener noreferrer">Open the scheduling page in a new tab.</a></p></noscript></div>
+        <p class="schedule-disclaimer">Please use the scheduling form only for appointment details. Do not include sensitive personal, medical, or crisis information in Calendly's notes or messages. Here to Listen is not an emergency or crisis service.</p>
+      </div>
+    </section>
+    <section class="contact-section" id="contact"><div class="section-wrap inquiry-wrap"><div class="contact-mark" aria-hidden="true">♡</div><p class="eyebrow">Not ready to schedule?</p><h2>Start with a<br><em>simple hello.</em></h2><p>Have a question about how conversations work? Send a brief inquiry. Please avoid sharing sensitive or urgent personal details.</p>
+      <form class="inquiry-form" id="inquiryForm">
+        <div class="form-row"><label for="inquiry-name">Your name</label><input id="inquiry-name" name="name" type="text" autocomplete="name" required maxlength="100"></div>
+        <div class="form-row"><label for="inquiry-email">Email address</label><input id="inquiry-email" name="email" type="email" autocomplete="email" required maxlength="160"></div>
+        <div class="form-row"><label for="inquiry-type">What are you interested in?</label><select id="inquiry-type" name="interest"><option value="General question">I have a general question</option><option value="Just Listen">Just Listen</option><option value="Talk It Out">Talk It Out</option><option value="Work It Out">Work It Out</option><option value="Life Direction">Life Direction</option><option value="Other">Something else</option></select></div>
+        <div class="form-row"><label for="inquiry-message">A brief message <span>(optional)</span></label><textarea id="inquiry-message" name="message" rows="4" maxlength="1000" placeholder="A general question about the service is plenty. Please don't include sensitive details."></textarea></div>
+        <label class="privacy-check"><input type="checkbox" id="inquiry-ack" required><span>I understand this is a non-clinical service and this form is not for emergencies or crisis support.</span></label>
+        <button class="button button-light" type="submit">Prepare email inquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-help" id="inquiry-status" role="status">Your email app will open with the inquiry addressed to dial.in.listen@gmail.com. Nothing is stored on this website.</p>
+      </form>
+    </div></section>
   </main>
 
   <footer class="site-footer"><div class="section-wrap footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>here to <strong>listen</strong></span></a><p>Sometimes you don't need an answer.<br>You just need someone to listen.</p><a class="back-top" href="#top">Back to top ↑</a></div><div class="section-wrap footer-bottom"><span>© <span id="year"></span> Here to Listen</span><span>Non-clinical listening and conversation service.</span><a href="#boundaries">Service boundaries & safety</a></div><p class="legal-note section-wrap">Here to Listen is not a healthcare provider or crisis service. Nothing on this website constitutes medical, psychological, legal, or other professional advice. Service scope, privacy practices, terms, and applicable legal requirements must be reviewed before accepting clients.</p></footer>
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 </body>
 </html>
