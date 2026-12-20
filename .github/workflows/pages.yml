@@ -1,4 +1,4 @@
-name: Deploy Here to Listen to GitHub Pages
+name: Deploy Dial-In Conversations to GitHub Pages
 
 on:
   push:
