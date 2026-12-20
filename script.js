@@ -27,6 +27,15 @@ if (inquiryForm) {
   const submitButton = inquiryForm.querySelector('button[type="submit"]');
   const statusMessage = inquiryForm.querySelector("#inquiry-status");
   const originalButtonText = submitButton ? submitButton.innerHTML : "";
+  const successDialog = document.querySelector("#inquiry-success");
+  const closeSuccessDialog = document.querySelector("#close-success-dialog");
+
+  if (successDialog && closeSuccessDialog) {
+    closeSuccessDialog.addEventListener("click", () => successDialog.close());
+    successDialog.addEventListener("click", (event) => {
+      if (event.target === successDialog) successDialog.close();
+    });
+  }
 
   inquiryForm.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -61,8 +70,12 @@ if (inquiryForm) {
 
       inquiryForm.reset();
       if (statusMessage) {
-        statusMessage.textContent = "Thank you! Your inquiry has been sent successfully. I'll be in touch as soon as I can.";
+        statusMessage.textContent = "Your inquiry was sent successfully.";
         statusMessage.dataset.state = "success";
+      }
+      if (successDialog && typeof successDialog.showModal === "function") {
+        successDialog.showModal();
+        closeSuccessDialog?.focus();
       }
     } catch (error) {
       if (statusMessage) {
