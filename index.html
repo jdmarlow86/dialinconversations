@@ -114,14 +114,15 @@
       </div>
     </section>
     <section class="contact-section" id="contact"><div class="section-wrap inquiry-wrap"><div class="contact-mark" aria-hidden="true">♡</div><p class="eyebrow">Not ready to schedule?</p><h2>Start with a<br><em>simple hello.</em></h2><p>Have a question about how conversations work? Send a brief inquiry. Please avoid sharing sensitive or urgent personal details.</p>
-      <form class="inquiry-form" id="inquiryForm">
+      <form class="inquiry-form" id="inquiryForm" action="https://formspree.io/f/mnpvgqno" method="POST">
+        <input type="hidden" name="_subject" value="Here to Listen — New inquiry">
         <div class="form-row"><label for="inquiry-name">Your name</label><input id="inquiry-name" name="name" type="text" autocomplete="name" required maxlength="100"></div>
         <div class="form-row"><label for="inquiry-email">Email address</label><input id="inquiry-email" name="email" type="email" autocomplete="email" required maxlength="160"></div>
         <div class="form-row"><label for="inquiry-type">What are you interested in?</label><select id="inquiry-type" name="interest"><option value="General question">I have a general question</option><option value="Just Listen">Just Listen</option><option value="Talk It Out">Talk It Out</option><option value="Work It Out">Work It Out</option><option value="Life Direction">Life Direction</option><option value="Other">Something else</option></select></div>
         <div class="form-row"><label for="inquiry-message">A brief message <span>(optional)</span></label><textarea id="inquiry-message" name="message" rows="4" maxlength="1000" placeholder="A general question about the service is plenty. Please don't include sensitive details."></textarea></div>
         <label class="privacy-check"><input type="checkbox" id="inquiry-ack" required><span>I understand this is a non-clinical service and this form is not for emergencies or crisis support.</span></label>
-        <button class="button button-light" type="submit">Prepare email inquiry <span aria-hidden="true">↗</span></button>
-        <p class="form-help" id="inquiry-status" role="status">Your email app will open with the inquiry addressed to dial.in.listen@gmail.com. Nothing is stored on this website.</p>
+        <button class="button button-light" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-help" id="inquiry-status" role="status">Your message will be sent securely through Formspree. Please do not include sensitive or urgent personal details.</p>
       </form>
     </div></section>
   </main>
