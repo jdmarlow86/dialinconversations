@@ -15,3 +15,21 @@
 .booking-options{gap:28px}
 .booking-label{display:block;margin-bottom:14px;font-size:16px;font-weight:700;letter-spacing:.04em}
 @media(max-width:650px){.booking-options{gap:22px}.booking-label{font-size:16px;margin-bottom:12px}}
+
+ 
+/* Plain-language policy pages */
+.policy-page{min-height:100vh}.policy-home-link{font-size:12px;color:var(--green);font-weight:700}
+.policy-main{max-width:850px;padding-top:70px;padding-bottom:100px}.policy-main h1{font-size:clamp(46px,6vw,66px);margin:22px 0 18px}
+.policy-lede{max-width:720px;font-size:18px;line-height:1.8;color:#59665d}.policy-updated{font-size:11px;color:#879087;margin:22px 0 48px}
+.policy-section{padding:27px 0;border-top:1px solid var(--line)}.policy-section h2{font-family:var(--display);font-size:22px;letter-spacing:-.6px;font-weight:650;margin:0 0 13px}
+.policy-section p,.policy-section li{font-size:14px;line-height:1.9;color:#58645c}.policy-section ul{padding-left:22px}.policy-section li{padding:4px 0}
+.policy-section a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.policy-links{list-style:none;padding-left:0!important}.policy-links li{padding:5px 0}
+.policy-reminder{background:#e9ede5;padding:20px 22px;font-size:12px;line-height:1.8;color:#536258;margin:35px 0}.policy-back-button{margin-top:10px}
+.booking-acknowledgment{max-width:760px;margin:0 0 24px;padding:19px 22px;background:#e9ede5;border:1px solid #dce5da}
+.booking-acknowledgment label{display:flex;gap:12px;align-items:flex-start;font-size:12px;line-height:1.8;color:#4e5c53}
+.booking-acknowledgment input{margin-top:5px;accent-color:var(--green);flex:0 0 auto}
+.booking-acknowledgment a{color:var(--green);text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.booking-acknowledgment p{font-size:10px;color:#758078;margin:9px 0 0 26px}
+.price-option-link{position:relative}.price-option-link small{font-size:9px;color:var(--green);font-weight:700}
+.footer-bottom{flex-wrap:wrap;gap:12px}
+@media(max-width:650px){.policy-main{padding-top:45px;padding-bottom:70px}.policy-lede{font-size:16px}.policy-section h2{font-size:20px}.policy-section p,.policy-section li{font-size:13px}.booking-acknowledgment{padding:16px}.policy-home-link{font-size:11px}}
