@@ -86,7 +86,7 @@
       <details><summary>Is this therapy or counseling?<span>+</span></summary><p>No. Dial-In Conversations is intended as a non-clinical listening and conversation service. It does not diagnose or treat mental-health conditions and is not a substitute for a licensed professional.</p></details>
       <details><summary>Will I be told what to do?<span>+</span></summary><p>No. The goal is to listen and, if you want, help you explore your own thoughts and options. You remain in charge of your decisions.</p></details>
       <details><summary>Do I have to talk about something specific?<span>+</span></summary><p>Not at all. You can bring a particular situation, talk about your day, or simply start wherever feels comfortable.</p></details>
-      <details><summary>Is this confidential?<span>+</span></summary><p>Your privacy will be treated respectfully, but absolute confidentiality cannot be promised. Before any session is arranged, you'll receive clear information about privacy, recordkeeping, and any applicable safety or legal limits.</p></details>
+      <details><summary>Is this confidential?<span>+</span></summary><p>Sessions are not recorded and no written notes are made about what you discuss. Your privacy is treated with care, but absolute confidentiality or therapist-client legal privilege cannot be promised. Limited safety or legally required disclosures may apply. See the <a href="privacy.html">Privacy Notice</a> for details.</p></details>
       <details><summary>How much does a conversation cost?<span>+</span></summary><p>Just Listen sessions are $10 for 30 minutes, $20 for 60 minutes, or $30 for 90 minutes. The free 30-minute Initial Conversation is always complimentary.</p></details>
     </div></div></section>
 
@@ -94,22 +94,22 @@
       <div class="section-wrap">
         <div class="section-kicker">06 / Choose a time</div>
         <div class="schedule-heading"><div><h2>Let's find a time<br><em>to talk.</em></h2><p class="body-large">Whether you'd like to get acquainted first or you're ready for a listening session, choose the option that feels right. You'll review the details before confirming through Calendly.</p></div><div class="schedule-note"><span>♡</span><p>There's no need to explain everything in advance. A simple booking is enough to get started.</p></div></div>
-        <div class="booking-options">
+        <div class="booking-acknowledgment"><label><input type="checkbox" id="booking-ack"><span>I understand Dial-In Conversations is a non-clinical listening service, not therapy or crisis support. I have read the <a href="terms.html" target="_blank" rel="noopener">Service Terms</a> and <a href="privacy.html" target="_blank" rel="noopener">Privacy Notice</a>.</span></label><p id="booking-ack-help" role="status" aria-live="polite">Please check this box before opening a booking link.</p></div><div class="booking-options">
           <article class="booking-card">
             <span class="booking-label">Start here · Free</span>
             <h3>Initial Conversation</h3>
             <p class="booking-duration">30 minutes · No charge</p>
             <p>A relaxed first conversation to get acquainted, ask questions, and learn what to expect from Dial-In Conversations. No pressure to book a paid session.</p>
-            <a class="button button-dark" href="https://calendly.com/dial-in-listen/30min" target="_blank" rel="noopener noreferrer">Book a free introduction <span aria-hidden="true">↗</span></a>
+            <a class="button button-dark" data-booking-link href="https://calendly.com/dial-in-listen/30min" target="_blank" rel="noopener noreferrer">Book a free introduction <span aria-hidden="true">↗</span></a>
           </article>
           <article class="booking-card booking-card-primary">
             <span class="booking-label">Main service</span>
             <h3>Just Listen</h3>
             <p class="booking-duration">Simple, straightforward pricing</p>
             <div class="price-options" aria-label="Choose a Just Listen session length">
-              <a class="price-option price-option-link" href="https://calendly.com/dial-in-listen/listening" target="_blank" rel="noopener noreferrer" aria-label="Book Just Listen for 30 minutes, 10 dollars"><span>30 minutes</span><strong>$10</strong><small>Book ↗</small></a>
-              <a class="price-option price-option-link" href="https://calendly.com/dial-in-listen/just-listen-60-minutes" target="_blank" rel="noopener noreferrer" aria-label="Book Just Listen for 60 minutes, 20 dollars"><span>60 minutes</span><strong>$20</strong><small>Book ↗</small></a>
-              <a class="price-option price-option-link" href="https://calendly.com/dial-in-listen/just-listen-90-minutes" target="_blank" rel="noopener noreferrer" aria-label="Book Just Listen for 90 minutes, 30 dollars"><span>90 minutes</span><strong>$30</strong><small>Book ↗</small></a>
+              <a class="price-option price-option-link" data-booking-link href="https://calendly.com/dial-in-listen/listening" target="_blank" rel="noopener noreferrer" aria-label="Book Just Listen for 30 minutes, 10 dollars"><span>30 minutes</span><strong>$10</strong><small>Book ↗</small></a>
+              <a class="price-option price-option-link" data-booking-link href="https://calendly.com/dial-in-listen/just-listen-60-minutes" target="_blank" rel="noopener noreferrer" aria-label="Book Just Listen for 60 minutes, 20 dollars"><span>60 minutes</span><strong>$20</strong><small>Book ↗</small></a>
+              <a class="price-option price-option-link" data-booking-link href="https://calendly.com/dial-in-listen/just-listen-90-minutes" target="_blank" rel="noopener noreferrer" aria-label="Book Just Listen for 90 minutes, 30 dollars"><span>90 minutes</span><strong>$30</strong><small>Book ↗</small></a>
             </div>
             <p>A dedicated space to talk, vent, or work through what's on your mind at your own pace. You can share as much or as little as you like.</p>
           </article>
@@ -140,7 +140,7 @@
       <button class="button button-dark success-dialog-close" type="button" id="close-success-dialog">Back to Dial-In Conversations <span aria-hidden="true">→</span></button>
     </div>
   </dialog>
-  <footer class="site-footer"><div class="section-wrap footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>dial-in <strong>conversations</strong></span></a><p>Sometimes you don't need an answer.<br>You just need someone to listen.</p><a class="back-top" href="#top">Back to top ↑</a></div><div class="section-wrap footer-bottom"><span>© <span id="year"></span> Dial-In Conversations</span><span>Non-clinical listening and conversation service.</span><a href="#boundaries">Service boundaries & safety</a></div><p class="legal-note section-wrap">Dial-In Conversations is not a healthcare provider or crisis service. Nothing on this website constitutes medical, psychological, legal, or other professional advice. Service scope, privacy practices, terms, and applicable legal requirements must be reviewed before accepting clients.</p></footer>
+  <footer class="site-footer"><div class="section-wrap footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>dial-in <strong>conversations</strong></span></a><p>Sometimes you don't need an answer.<br>You just need someone to listen.</p><a class="back-top" href="#top">Back to top ↑</a></div><div class="section-wrap footer-bottom"><span>© <span id="year"></span> Dial-In Conversations</span><span>Non-clinical listening and conversation service.</span><a href="#boundaries">Service boundaries & safety</a><a href="privacy.html">Privacy Notice</a><a href="terms.html">Service Terms</a></div><p class="legal-note section-wrap">Dial-In Conversations is not a healthcare provider or crisis service. Nothing on this website constitutes medical, psychological, legal, or other professional advice.</p></footer>
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 </body>
 </html>
