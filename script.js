@@ -90,3 +90,25 @@ if (inquiryForm) {
     }
   });
 }
+
+ 
+// Booking acknowledgement: this is an on-site reminder, not a legal signature.
+const bookingAcknowledgment = document.getElementById("booking-ack");
+const bookingAcknowledgmentHelp = document.getElementById("booking-ack-help");
+document.querySelectorAll("[data-booking-link]").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    if (!bookingAcknowledgment || !bookingAcknowledgment.checked) {
+      event.preventDefault();
+      if (bookingAcknowledgmentHelp) bookingAcknowledgmentHelp.textContent = "Please review the Service Terms and Privacy Notice, then check the box to continue.";
+      if (bookingAcknowledgment) {
+        bookingAcknowledgment.focus();
+        bookingAcknowledgment.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+  });
+});
+if (bookingAcknowledgment) bookingAcknowledgment.addEventListener("change", () => {
+  if (bookingAcknowledgmentHelp) bookingAcknowledgmentHelp.textContent = bookingAcknowledgment.checked
+    ? "Thank you. You can now continue to the booking page."
+    : "Please check this box before opening a booking link.";
+});
