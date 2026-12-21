@@ -9,3 +9,9 @@
 
 /* Clear Just Listen pricing */
 .price-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 18px}.price-option{display:flex;flex-direction:column;gap:3px;padding:12px 10px;background:#e9ede5;border:1px solid #dce5da}.price-option span{font-size:10px;color:#68766b}.price-option strong{font-family:var(--display);font-size:22px;line-height:1.2;color:var(--deep)}.booking-card-primary .price-options{margin-top:2px}@media(max-width:650px){.price-options{gap:6px}.price-option{padding:10px 7px}.price-option span{font-size:9px}.price-option strong{font-size:20px}}
+
+
+/* Booking section visual spacing and clearer category labels */
+.booking-options{gap:28px}
+.booking-label{display:block;margin-bottom:14px;font-size:16px;font-weight:700;letter-spacing:.04em}
+@media(max-width:650px){.booking-options{gap:22px}.booking-label{font-size:16px;margin-bottom:12px}}
