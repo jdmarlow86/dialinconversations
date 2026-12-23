@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jdmarlow86.github.io/dialinconversations/sitemap.xml
