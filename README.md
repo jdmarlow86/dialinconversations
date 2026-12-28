@@ -21,4 +21,4 @@ https://jdmarlow86.github.io/dialinconversations/
 3. Publish finalized Terms, Privacy, and client agreement pages before collecting client information or accepting clients.
 4. Avoid collecting sensitive personal, medical, or crisis information through the inquiry form or booking notes.
 
-This is an informational website. Booking is handled externally through Calendly, and inquiries are submitted through Formspree.
+This is an informational website. Booking is handled externally through Cal.com, and inquiries are submitted through Formspree.
